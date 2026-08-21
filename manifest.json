@@ -1,0 +1,18 @@
+{
+  "name": "SAHIN HTML Protector",
+  "short_name": "SAHIN Protector",
+  "description": "A privacy-first HTML protection and obfuscation tool designed to protect source code while preserving website functionality.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0A0F1A",
+  "theme_color": "#0A0F1A",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
